@@ -5,3 +5,10 @@ There are already a wide variety of powerful applications for conducting self-pa
 Recent work [[5][]] has even shown that self-paced reading experiments can be conducted via Amazon's Mechanical Turk crowd-sourcing service and can generate reliable observations of some well-known experimental effects. As yet, however, there are very few Javascript-based solutions for conducting self-paced reading experiments via a web browser (but see [[6][]] for one solution) ([[5][]]'s work used Flash technology, which is seeing [waning support](https://en.wikipedia.org/wiki/Adobe_Flash#Criticisms) by browser developers), but with the advent of HTML5, Javascript-based solutions are becoming commonplace. JESPR is my attempt to contribute to a Javascript solution for conducting self-paced reading experiments.
 
 Hence, JESPR stands for "Javascript-Enabled Self-Paced Reading".
+
+[1]: http://www.ncbi.nlm.nih.gov/pubmed/6213735 "Just, M. A., Carpenter, P. A., & Woolley, J. D. 1982. Paradigms and processes in reading comprehension. _Journal of Experimental Psychology: General_, Vol 111: 228-238."
+[2]: http://www.superlab.com/ "Superlab by Cedrus Corporation"
+[3]: https://www.pstnet.com/eprime.cfm "E-Prime by Psychology Software Tools, Inc."
+[4]: http://www.u.arizona.edu/~kforster/dmdx/dmdx.htm "DMDX Display Software by Kenneth Forster"
+[5]: http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0116946 "Enochson K, Culbertson J (2015) Collecting Psycholinguistic Response Time Data Using Amazon Mechanical Turk. _PLoS ONE_ 10(3): e0116946. doi:10.1371/journal.pone.0116946"
+[6]: https://github.com/hlplab/hlpspr1 "Ibex self paced reading experiment by Human Language Processing Lab"
